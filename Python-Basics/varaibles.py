@@ -19,3 +19,15 @@ name_2="shaa"
 names="sha"
 
 
+
+#identifier:
+   #identifier is the name  given to identify  a variable ,class,function etc...
+#rules for naming  identifiers:
+#1.casesensitive:num1,Num1 both are different.
+#2.can be combination of uppercase,lowercase,digits or underscore(_).
+#3.An identifier cannot start with digit.
+#4.Don't use special symbols:@,!,#,% etc...
+#5.can be of any length.
+
+
+
